@@ -1,0 +1,34 @@
+        *{
+        font-family: 'Times New Roman', Times, serif;
+
+        }
+        body {
+            background-color: rgb(7, 7, 29);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .container {
+            text-align: center;
+        }
+
+        i {
+            color: green;
+            font-size: 80px;
+        }
+
+        .para{
+            color: green;
+            font-size: larger;
+        }
+
+        .my_para{
+            color: aliceblue;
+        }
+
+        a{
+            color: white;
+        }

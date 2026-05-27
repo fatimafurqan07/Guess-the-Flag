@@ -1,0 +1,39 @@
+
+    @import url('https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&display=swap');
+
+    body {
+      position: relative;
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: blue;
+    }
+
+    .silkscreen-regular {
+      font-family: "Silkscreen", sans-serif;
+      font-weight: 400;
+      font-style: normal;
+      text-align: center;
+      margin-top: 50px;
+    }
+
+  
+
+
+    h1{
+        color: red;
+        vertical-align: center;
+        text-align: center;
+        height: 60vh;
+        size: 20px;
+    }
+
+    button {
+      display: block;
+      margin: 20px auto;
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+
+
